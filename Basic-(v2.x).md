@@ -1,3 +1,6 @@
+# Basic
+
+### Configuration
 ```php
 $shippers = [
 	'Geis' => [
@@ -49,6 +52,7 @@ $config = [
 $configuration = new \Galek\Utils\Calendar\Configuration\CalendarManager($config);
 ```
 
+### Usages
 ```php
 $geis = $configuration->getShipper('cz', 'Geis');
 ```
